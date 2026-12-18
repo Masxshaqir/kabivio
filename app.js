@@ -1,5 +1,5 @@
 'use strict';
-const brand='Kabivio';
+const brand='KABIVO';
 const phone='4915153520733';
 const prices={'Basis':99,'Intensiv':149,'Textil Plus':229};
 const packageKeys={'Basis':'p1','Intensiv':'p2','Textil Plus':'p3'};
@@ -167,7 +167,7 @@ form.querySelectorAll('[data-edit-step]').forEach(button=>button.addEventListene
 form.addEventListener('submit',e=>{e.preventDefault();moveForward();});
 $('whatsapp-ready').addEventListener('click',e=>{if(!prepareEnquiry({focus:false}))e.preventDefault();});
 $('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(draft);$('feedback').textContent=t('copied');}catch{$('feedback').textContent=t('copyFail');}});
-$('download').addEventListener('click',()=>{const url=URL.createObjectURL(new Blob(['\uFEFF'+draft],{type:'text/plain;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='Kabivio-enquiry-'+lang+'.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);$('feedback').textContent=t('downloaded');});
+$('download').addEventListener('click',()=>{const url=URL.createObjectURL(new Blob(['\uFEFF'+draft],{type:'text/plain;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='KABIVO-enquiry-'+lang+'.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);$('feedback').textContent=t('downloaded');});
 refreshDateMinimum();
 window.addEventListener('pageshow',()=>{refreshDateMinimum();updateTotal();if(hasDraft){if(Object.keys(getErrors()).length){invalidateDraft();validate();}else renderDraft();}});
 setLanguage(lang);
@@ -176,7 +176,7 @@ if('IntersectionObserver' in window){const observer=new IntersectionObserver(ent
 if(document.modelContext?.registerTool){
  const lifecycle=new AbortController();
  const register=tool=>{try{Promise.resolve(document.modelContext.registerTool(tool,{signal:lifecycle.signal})).catch(()=>{});}catch{}};
- register({name:'configure_cleaning_draft',description:'Select a Kabivio cleaning package, truck count and optional page language. Updates visible state without contacting anyone or booking.',inputSchema:{type:'object',properties:{package:{type:'string',enum:Object.keys(prices)},quantity:{type:'integer',minimum:1,maximum:20},language:{type:'string',enum:['de','en','tr','ar']}},required:['package','quantity'],additionalProperties:false},annotations:{readOnlyHint:false,untrustedContentHint:false},execute(input){if(!input||typeof input!=='object')throw new Error('Invalid input');if(input.language!==undefined&&!Object.hasOwn(translations,input.language))throw new Error('Invalid language');const result=configure(input.package,input.quantity);if(input.language)setLanguage(input.language);return {...result,language:lang};}});
- register({name:'prepare_cleaning_enquiry',description:'Validate the visible form and show the Kabivio review step with a WhatsApp enquiry draft. Does not open WhatsApp, send any message, or book an appointment.',inputSchema:{type:'object',properties:{},additionalProperties:false},annotations:{readOnlyHint:false,untrustedContentHint:false},execute(){const url=prepareEnquiry();return url?{prepared:true,recipient:phone,url,messageSent:false,bookingCreated:false}:{prepared:false,error:$('errors').textContent,messageSent:false};}});
+ register({name:'configure_cleaning_draft',description:'Select a KABIVO cleaning package, truck count and optional page language. Updates visible state without contacting anyone or booking.',inputSchema:{type:'object',properties:{package:{type:'string',enum:Object.keys(prices)},quantity:{type:'integer',minimum:1,maximum:20},language:{type:'string',enum:['de','en','tr','ar']}},required:['package','quantity'],additionalProperties:false},annotations:{readOnlyHint:false,untrustedContentHint:false},execute(input){if(!input||typeof input!=='object')throw new Error('Invalid input');if(input.language!==undefined&&!Object.hasOwn(translations,input.language))throw new Error('Invalid language');const result=configure(input.package,input.quantity);if(input.language)setLanguage(input.language);return {...result,language:lang};}});
+ register({name:'prepare_cleaning_enquiry',description:'Validate the visible form and show the KABIVO review step with a WhatsApp enquiry draft. Does not open WhatsApp, send any message, or book an appointment.',inputSchema:{type:'object',properties:{},additionalProperties:false},annotations:{readOnlyHint:false,untrustedContentHint:false},execute(){const url=prepareEnquiry();return url?{prepared:true,recipient:phone,url,messageSent:false,bookingCreated:false}:{prepared:false,error:$('errors').textContent,messageSent:false};}});
  window.addEventListener('pagehide',event=>{if(!event.persisted)lifecycle.abort();});
 }

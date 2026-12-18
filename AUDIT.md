@@ -1,6 +1,6 @@
 # Website audit — 30 September 2026
 
-Scope: the static Kabivio website, its local assets, four translations, enquiry flow and publishing configuration. No backend, account system or payment processing exists in this project.
+Scope: the static KABIVO website, its local assets, four translations, enquiry flow and publishing configuration. No backend, account system or payment processing exists in this project.
 
 ## Changes
 - Fresh links/reloads now start at the hero even when an old shared URL contains a section fragment. Internal navigation and browser history continue to work. Scroll reset stops once the visitor interacts.

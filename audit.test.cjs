@@ -122,7 +122,7 @@ test('download contains the exact localized enquiry and a safe filename',async()
   a.w.URL.createObjectURL=value=>{blob=value;return 'blob:https://example.test/test';};a.w.URL.revokeObjectURL=()=>{};
   a.w.HTMLAnchorElement.prototype.click=function(){filename=this.download;};a.$('download').click();
   const text=await new Promise((resolve,reject)=>{const reader=new a.w.FileReader();reader.onload=()=>resolve(reader.result);reader.onerror=reject;reader.readAsText(blob);});
-  assert.equal(text.replace(/^\uFEFF/,''),a.$('result').textContent);assert.equal(filename,'Kabivio-enquiry-ar.txt');assert.equal(a.$('feedback').textContent,a.run("t('downloaded')"));
+  assert.equal(text.replace(/^\uFEFF/,''),a.$('result').textContent);assert.equal(filename,'KABIVO-enquiry-ar.txt');assert.equal(a.$('feedback').textContent,a.run("t('downloaded')"));
  }finally{a.close();}
 });
 test('a stale restored review is revalidated and cannot keep an expired-date send link',()=>{
@@ -156,4 +156,19 @@ for(const type of ['navigate','reload','back_forward'])test('navigation policy: 
   assert.equal(w.location.hash,'');assert.equal(w.location.search,'?lang=ar');assert.equal(w.history.scrollRestoration,'manual');
   const before=calls.length;w.dispatchEvent(new w.Event('pointerdown'));w.dispatchEvent(new w.PageTransitionEvent('pageshow',{persisted:false}));assert.equal(calls.length,before,'late load must not yank a visitor who interacted');assert.equal(w.history.scrollRestoration,'auto');
  }finally{w.close();}
+});
+
+test('KABIVO is the title, legal display name and WhatsApp enquiry brand in every locale',()=>{
+ for(const lang of ['de','en','tr','ar']){
+  const a=setup(lang);
+  try{
+   assert.match(a.d.title,/^KABIVO\b/);
+   assert.match(a.d.querySelector('[data-i18n=legalText]').textContent,/KABIVO/);
+   assert.match(a.d.querySelector('[data-i18n=rights]').textContent,/KABIVO/);
+   a.submit();a.address();a.submit();
+   const draft=new URL(a.$('whatsapp-ready').href).searchParams.get('text');
+   assert.match(draft,/KABIVO/);assert.doesNotMatch(draft,/kabivio|كابيفيو/i);
+   assert.equal(a.opened.length,0);
+  }finally{a.close();}
+ }
 });
