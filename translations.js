@@ -55,7 +55,6 @@ const translations = {
     "choose": "Auswählen",
     "p2badge": "FÜR DIE DETAILS",
     "priceNote": "Planpreise. Anfahrt, Zusatzaufwand, Steuerstatus und Endpreis bestätigen wir vor dem Auftrag.",
-    "exclusions": "Keine Außenwäsche, Motorreinigung, Ozonbehandlung oder Schimmel- und Gefahrstoffsanierung. Flecken lassen sich nicht immer vollständig entfernen.",
     "processTag": "SO EINFACH GEHT’S",
     "processTitle": "Dein Weg zur sauberen Kabine.",
     "steps": [
@@ -268,7 +267,6 @@ const translations = {
     "choose": "Choose package",
     "p2badge": "FOR THE DETAILS",
     "priceNote": "Planning prices. Travel, extra work, tax treatment and the final price are confirmed before the order.",
-    "exclusions": "Exterior washing, engine cleaning, ozone treatment, mould remediation and hazardous contamination are excluded. Complete stain removal cannot always be achieved.",
     "processTag": "HOW IT WORKS",
     "processTitle": "A cleaner cabin, in three steps.",
     "steps": [
@@ -481,7 +479,6 @@ const translations = {
     "choose": "Paketi seç",
     "p2badge": "AYRINTILAR İÇİN",
     "priceNote": "Planlama fiyatlarıdır. Ulaşım, ek işlemler, vergi durumu ve son fiyat siparişten önce onaylanır.",
-    "exclusions": "Dış yıkama, motor temizliği, ozon uygulaması, küf ve tehlikeli madde temizliği kapsam dışındadır. Lekelerin tamamen çıkması her zaman mümkün değildir.",
     "processTag": "NASIL ÇALIŞIR?",
     "processTitle": "Üç adımda daha temiz bir kabin.",
     "steps": [
@@ -694,7 +691,6 @@ const translations = {
     "choose": "اختر الباقة",
     "p2badge": "للتفاصيل الدقيقة",
     "priceNote": "أسعار للتخطيط. نؤكد الانتقال والإضافات والمعاملة الضريبية والسعر النهائي قبل الطلب.",
-    "exclusions": "لا تشمل الخدمة الغسيل الخارجي أو تنظيف المحرك أو المعالجة بالأوزون أو إزالة العفن والمواد الخطرة. لا يمكن ضمان إزالة جميع البقع بالكامل.",
     "processTag": "كيف نعمل؟",
     "processTitle": "كابينة أنظف في ثلاث خطوات.",
     "steps": [
