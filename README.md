@@ -50,7 +50,7 @@ A restrictive Content Security Policy permits only local scripts, styles, fonts 
 ## Regression tests
 Use Node.js 20 or newer and pnpm. Install with `pnpm install --frozen-lockfile --ignore-scripts`, then run `pnpm test`. The lockfile pins the test dependencies. These commands are for development only.
 
-The suite covers 131 cases: all four languages, all three packages and electricity options, truck counts 1/2/20, invalid inputs, past dates, postcode digit normalization, literal rendering of HTML-like notes, review/message consistency, back/edit/reset, clipboard denial/download fallback, reduced-motion behavior, page lifecycle and navigation rules. It does not contact WhatsApp or create bookings.
+The suite covers all four languages, both packages and all electricity options, truck counts 1/2/20, invalid inputs, past dates, postcode digit normalization, literal rendering of HTML-like notes, review/message consistency, back/edit/reset, clipboard denial/download fallback, reduced-motion behavior, page lifecycle and navigation rules. It does not contact WhatsApp or create bookings.
 
 Before deployment, also test the real browser at 320, 390, 768 and 1280 CSS pixels, confirm fresh links/reloads start at the top, and check internal navigation, keyboard focus, animation, Back/Forward and console errors. Browser/device testing remains necessary; DOM tests do not emulate Safari or visual layout.
 

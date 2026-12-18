@@ -26,30 +26,22 @@ const translations = {
     "strip3b": "Einzeltermine und mehrere Fahrzeuge",
     "servicesTag": "DEINE KABINE. DEINE WAHL.",
     "servicesTitle": "Welcher Neustart passt zu dir?",
-    "servicesIntro": "Vom schnellen Auffrischen bis zur Textilpflege. Wähle, was deine Kabine braucht.",
+    "servicesIntro": "Zwei Pakete für dein Fahrerhaus: eine komplette Innenreinigung oder mehr Zeit für die Details.",
     "p1": "Basis",
     "p1sub": "Staub raus. Frische rein.",
     "p1items": [
-      "Lose Verschmutzungen absaugen",
-      "Zugängliche Oberflächen reinigen",
-      "Innenscheiben reinigen",
-      "Fußmatten trocken reinigen"
+      "Sitze, Fußraum und Matten absaugen",
+      "Cockpit, Türverkleidungen, Ablagen und zugängliche Flächen reinigen",
+      "Front- und Seitenscheiben innen reinigen",
+      "Sicher erreichbare Spiegelflächen reinigen"
     ],
     "p2": "Intensiv",
     "p2sub": "Gründlich bis in die Fugen.",
     "p2items": [
       "Alle Leistungen aus Basis",
-      "Fugen und Ablagen intensiver reinigen",
-      "Kontaktflächen materialgerecht pflegen",
-      "Gründlichere Reinigung des Fußraums"
-    ],
-    "p3": "Textil Plus",
-    "p3sub": "Mit Sitz- und Textilreinigung.",
-    "p3items": [
-      "Alle Leistungen aus Intensiv",
-      "Geeignete Sitze nass reinigen",
-      "Geeignete textile Bodenflächen reinigen",
-      "Materialtest und Trockenzeit abstimmen"
+      "Fugen, Kanten und schwer erreichbare Ecken gründlicher reinigen",
+      "Ablagen, Türfächer und Kontaktflächen detailliert reinigen",
+      "Sitznähte, Fußraum und Matten intensiver absaugen"
     ],
     "perCab": "Planpreis pro Kabine",
     "choose": "Auswählen",
@@ -113,8 +105,8 @@ const translations = {
         "Einen geeigneten, genehmigten Stellplatz, Zugang zur Kabine sowie gegebenenfalls Strom und Wasser. Die ordnungsgemäße Aufnahme und Entsorgung des Schmutzwassers muss vorab geklärt sein. Gib im Anfrageformular an, ob eine Steckdose verfügbar ist oder wir eine Stromversorgung mitbringen sollen. Die Möglichkeiten stimmen wir vorher ab."
       ],
       [
-        "Kann ich direkt nach einer Textilreinigung losfahren?",
-        "Textilien brauchen je nach Material, Feuchtigkeit und Belüftung ausreichend Trockenzeit. Der Zeitpunkt für die weitere Nutzung wird vor Ort besprochen."
+        "Was ist der Unterschied zwischen Basis und Intensiv?",
+        "Basis deckt die regelmäßige Innenreinigung ab. Intensiv umfasst alle Basis-Leistungen und geht bei Fugen, Ecken, Ablagen und Sitznähten mehr ins Detail."
       ],
       [
         "Sind stark verschmutzte Kabinen enthalten?",
@@ -151,17 +143,17 @@ const translations = {
     "dashLabel": "Cockpit",
     "floorLabel": "Fußraum",
     "seatTitle": "Dein Platz zum Wohlfühlen.",
-    "seatText": "Sitze absaugen oder geeignete Polster nass reinigen lassen. Textilpflege ist im Paket Textil Plus geplant.",
+    "seatText": "Wir saugen die Sitze ab. Mit Intensiv nehmen wir uns mehr Zeit für Nähte und Zwischenräume.",
     "dashTitle": "Klarer Blick. Saubere Details.",
     "dashText": "Zugängliche Oberflächen und Innenscheiben reinigen. Mit Intensiv kümmern wir uns zusätzlich um Fugen und Ablagen.",
     "floorTitle": "Frische beginnt ganz unten.",
-    "floorText": "Fußraum absaugen und Matten trocken reinigen. Geeignete textile Bodenflächen sind Teil von Textil Plus.",
+    "floorText": "Wir saugen Fußraum und Matten ab. Mit Intensiv reinigen wir Ecken und Kanten gründlicher.",
     "windowsLabel": "Fenster",
     "windowsTitle": "Freie Sicht von innen.",
     "windowsText": "Wir reinigen die Innenseiten der Front- und Seitenscheiben.",
     "mirrorsLabel": "Spiegel",
     "mirrorsTitle": "Saubere Spiegelflächen.",
-    "mirrorsText": "Sicher erreichbare Spiegelflächen reinigen wir nach Absprache.",
+    "mirrorsText": "Sicher erreichbare Spiegelflächen sind in beiden Paketen enthalten.",
     "tapHint": "Bereich antippen und mehr erfahren",
     "discover": "Kabine entdecken",
     "ribbon1": "MOBILE INNENREINIGUNG",
@@ -184,9 +176,8 @@ const translations = {
     "buildingNumberPlaceholder": "z. B. 12a",
     "addressHint": "Bitte die Adresse angeben, an der dein LKW gereinigt werden soll.",
     "serviceAreaLabel": "Unser Servicegebiet",
-    "p1difference": "Für Staub, Oberflächen und Innenscheiben.",
-    "p2difference": "Basis + intensivere Pflege von Fugen und Ablagen.",
-    "p3difference": "Intensiv + Nassreinigung geeigneter Sitze und Textilböden.",
+    "p1difference": "Komplette Innenreinigung für die regelmäßige Pflege.",
+    "p2difference": "Alles aus Basis, plus gründlichere Reinigung von Fugen, Kanten und Ecken.",
     "bookingProgress": "Schritte deiner Anfrage",
     "bookingStep1": "Reinigung",
     "bookingStep2": "Standort",
@@ -244,30 +235,22 @@ const translations = {
     "strip3b": "Single cabins or multiple vehicles",
     "servicesTag": "YOUR CABIN. YOUR CHOICE.",
     "servicesTitle": "Choose your fresh start.",
-    "servicesIntro": "From a quick refresh to upholstery care. Choose what your cabin needs.",
+    "servicesIntro": "Two packages for your cab: a complete interior clean or extra time for the details.",
     "p1": "Essential",
     "p1sub": "Dust out. Freshness in.",
     "p1items": [
-      "Vacuum loose dirt",
-      "Clean accessible surfaces",
-      "Clean interior windows",
-      "Dry-clean floor mats"
+      "Vacuum seats, footwell and mats",
+      "Clean the dashboard, door panels, storage compartments and accessible surfaces",
+      "Clean the inside of the windscreen and side windows",
+      "Clean safely reachable mirror glass"
     ],
     "p2": "Intensive",
     "p2sub": "A deeper clean, down to the gaps.",
     "p2items": [
       "Everything in Essential",
-      "Deeper cleaning of gaps and storage areas",
-      "Material-appropriate care for touch surfaces",
-      "More thorough footwell cleaning"
-    ],
-    "p3": "Textile Plus",
-    "p3sub": "With seat and fabric cleaning.",
-    "p3items": [
-      "Everything in Intensive",
-      "Wet-clean suitable seats",
-      "Clean suitable textile floor areas",
-      "Agree on a material test and drying time"
+      "Clean seams, edges and hard-to-reach corners more thoroughly",
+      "Detail storage compartments, door pockets and frequently touched surfaces",
+      "Vacuum seat seams, footwell and mats more thoroughly"
     ],
     "perCab": "Planned price per cabin",
     "choose": "Choose package",
@@ -331,8 +314,8 @@ const translations = {
         "A suitable, authorised parking space, access to the cabin and, where needed, electricity and water. Proper collection and disposal of wastewater must be agreed in advance. Use the enquiry form to tell us whether a power socket is available or you need us to bring a power supply. We’ll agree the arrangements in advance."
       ],
       [
-        "Can I drive straight after upholstery cleaning?",
-        "Fabrics need enough drying time depending on the material, moisture and ventilation. We discuss when the cabin can be used again on site."
+        "What is the difference between Essential and Intensive?",
+        "Essential covers routine interior cleaning. Intensive includes everything in Essential and adds more detailed work on seams, corners, storage compartments and seat stitching."
       ],
       [
         "Are very dirty cabins included?",
@@ -369,17 +352,17 @@ const translations = {
     "dashLabel": "Cockpit",
     "floorLabel": "Floor",
     "seatTitle": "A place to feel good.",
-    "seatText": "Vacuum your seats or wet-clean suitable upholstery. Textile cleaning is planned in the Textile Plus package.",
+    "seatText": "We vacuum the seats. Intensive adds more time for seams and gaps.",
     "dashTitle": "Clear views. Clean details.",
     "dashText": "Cleaning accessible surfaces and inside windows. Intensive also covers extra attention to gaps and storage areas.",
     "floorTitle": "Fresh starts from the floor up.",
-    "floorText": "Vacuum the footwell and dry-clean mats. Suitable textile floor surfaces are included in Textile Plus.",
+    "floorText": "We vacuum the footwell and mats. Intensive gives extra attention to edges and corners.",
     "windowsLabel": "Windows",
     "windowsTitle": "A clear view from inside.",
     "windowsText": "We clean the inside of the windscreen and side windows.",
     "mirrorsLabel": "Mirrors",
     "mirrorsTitle": "Clean mirror glass.",
-    "mirrorsText": "Safely reachable mirror glass can be cleaned by agreement.",
+    "mirrorsText": "Safely reachable mirror glass is included in both packages.",
     "tapHint": "Tap an area to explore the care",
     "discover": "Explore the cabin",
     "ribbon1": "MOBILE INTERIOR CLEANING",
@@ -402,9 +385,8 @@ const translations = {
     "buildingNumberPlaceholder": "e.g. 12a",
     "addressHint": "Enter the address where your truck should be cleaned.",
     "serviceAreaLabel": "Our service area",
-    "p1difference": "For dust, surfaces and interior windows.",
-    "p2difference": "Essential + deeper care for gaps and storage areas.",
-    "p3difference": "Intensive + wet-cleaning suitable seats and textile floors.",
+    "p1difference": "A complete interior clean for regular upkeep.",
+    "p2difference": "Everything in Essential, plus a more detailed clean of seams, edges and corners.",
     "bookingProgress": "Enquiry steps",
     "bookingStep1": "Cleaning",
     "bookingStep2": "Location",
@@ -462,30 +444,22 @@ const translations = {
     "strip3b": "Tek kabin veya birden fazla araç",
     "servicesTag": "SENİN KABİNİN. SENİN SEÇİMİN.",
     "servicesTitle": "Yeni başlangıcını seç.",
-    "servicesIntro": "Hafif temizlikten döşeme bakımına kadar. Kabininizin ihtiyacına uygun paketi seçin.",
+    "servicesIntro": "Kabinin için iki paket: kapsamlı iç temizlik veya ayrıntılara daha fazla zaman.",
     "p1": "Temel",
     "p1sub": "Tozlar gitsin, ferahlık gelsin.",
     "p1items": [
-      "Serbest kirlerin vakumla alınması",
-      "Ulaşılabilir yüzeylerin temizliği",
-      "Camların içten temizliği",
-      "Paspasların kuru temizliği"
+      "Koltukları, ayak bölgesini ve paspasları süpürme",
+      "Gösterge paneli, kapı döşemeleri, eşya gözleri ve erişilebilir yüzeyleri temizleme",
+      "Ön camın ve yan camların içini temizleme",
+      "Güvenle erişilebilen ayna yüzeylerini temizleme"
     ],
     "p2": "Yoğun",
     "p2sub": "Aralıklara kadar ayrıntılı temizlik.",
     "p2items": [
-      "Temel paketteki tüm işlemler",
-      "Aralıkların ve gözlerin daha ayrıntılı temizliği",
-      "Temas yüzeylerine malzemeye uygun bakım",
-      "Ayak bölmesinin daha kapsamlı temizliği"
-    ],
-    "p3": "Tekstil Plus",
-    "p3sub": "Koltuk ve kumaş temizliği dahil.",
-    "p3items": [
-      "Yoğun paketteki tüm işlemler",
-      "Uygun koltukların ıslak temizliği",
-      "Uygun tekstil zeminlerin temizliği",
-      "Malzeme testi ve kuruma süresinin belirlenmesi"
+      "Temel paketin tüm hizmetleri",
+      "Aralıkları, kenarları ve zor ulaşılan köşeleri daha ayrıntılı temizleme",
+      "Eşya gözleri, kapı cepleri ve sık dokunulan yüzeyleri detaylı temizleme",
+      "Koltuk dikişlerini, ayak bölgesini ve paspasları daha ayrıntılı süpürme"
     ],
     "perCab": "Kabin başına planlanan fiyat",
     "choose": "Paketi seç",
@@ -549,8 +523,8 @@ const translations = {
         "Uygun ve izinli bir park yeri, kabine erişim ve gerektiğinde elektrik ile su. Kirli suyun usulüne uygun toplanması ve bertarafı önceden netleştirilmelidir. Talep formunda priz olup olmadığını veya elektrik kaynağını bizim getirmemiz gerektiğini belirtin. Ayrıntıları önceden netleştiririz."
       ],
       [
-        "Döşeme temizliğinden hemen sonra yola çıkabilir miyim?",
-        "Kumaşların malzeme, nem ve havalandırmaya bağlı olarak yeterince kuruması gerekir. Kabinin tekrar ne zaman kullanılabileceğini yerinde görüşürüz."
+        "Temel ve Yoğun paket arasındaki fark nedir?",
+        "Temel paket düzenli iç temizliği kapsar. Yoğun paket Temel hizmetlerin tamamına ek olarak aralıklarda, köşelerde, eşya gözlerinde ve koltuk dikişlerinde daha ayrıntılı temizlik sunar."
       ],
       [
         "Çok kirli kabinler pakete dahil mi?",
@@ -587,17 +561,17 @@ const translations = {
     "dashLabel": "Kokpit",
     "floorLabel": "Zemin",
     "seatTitle": "Kendini iyi hissedeceğin yer.",
-    "seatText": "Koltukların süpürülmesi veya uygun döşemelerin yıkanması. Döşeme temizliği Tekstil Plus paketinde planlanmıştır.",
+    "seatText": "Koltukları süpürüyoruz. Yoğun pakette dikiş ve aralıklara daha fazla zaman ayırıyoruz.",
     "dashTitle": "Net görüş. Temiz ayrıntılar.",
     "dashText": "Ulaşılabilir yüzeyler ve iç camlar temizlenir. Yoğun paket, aralık ve saklama alanlarına ek bakım içerir.",
     "floorTitle": "Ferahlık zeminden başlar.",
-    "floorText": "Ayak bölgesi süpürülür, paspaslar kuru temizlenir. Uygun tekstil zeminler Tekstil Plus paketine dahildir.",
+    "floorText": "Ayak bölgesini ve paspasları süpürüyoruz. Yoğun pakette köşe ve kenarları daha ayrıntılı temizliyoruz.",
     "windowsLabel": "Camlar",
     "windowsTitle": "İçeriden net görüş.",
     "windowsText": "Ön camın ve yan camların iç yüzeylerini temizliyoruz.",
     "mirrorsLabel": "Aynalar",
     "mirrorsTitle": "Temiz ayna yüzeyleri.",
-    "mirrorsText": "Güvenli şekilde erişilebilen ayna yüzeylerini anlaşmaya göre temizliyoruz.",
+    "mirrorsText": "Güvenle erişilebilen ayna yüzeyleri iki pakete de dâhildir.",
     "tapHint": "Bakımı keşfetmek için bir alana dokun",
     "discover": "Kabini keşfet",
     "ribbon1": "MOBİL İÇ TEMİZLİK",
@@ -620,9 +594,8 @@ const translations = {
     "buildingNumberPlaceholder": "Örn. 12a",
     "addressHint": "Tırınızın temizlenmesini istediğiniz yerin adresini girin.",
     "serviceAreaLabel": "Hizmet bölgemiz",
-    "p1difference": "Toz, yüzeyler ve iç camlar için.",
-    "p2difference": "Temel + aralık ve gözlere daha ayrıntılı bakım.",
-    "p3difference": "Yoğun + uygun koltuk ve tekstil zeminlerin ıslak temizliği.",
+    "p1difference": "Düzenli bakım için kapsamlı iç temizlik.",
+    "p2difference": "Temel paketin tamamı, ayrıca aralıklar, kenarlar ve köşelerde daha ayrıntılı temizlik.",
     "bookingProgress": "Talep adımları",
     "bookingStep1": "Temizlik",
     "bookingStep2": "Konum",
@@ -680,30 +653,22 @@ const translations = {
     "strip3b": "كابينة واحدة أو عدة شاحنات",
     "servicesTag": "كابينتك. واختيارك.",
     "servicesTitle": "اختار البداية المناسبة إلك.",
-    "servicesIntro": "من تنظيف خفيف إلى عناية بالأقمشة. اختر ما تحتاجه كابينتك.",
+    "servicesIntro": "باقتين لكبينتك: تنظيف داخلي كامل، أو تنظيف أدق مع وقت زيادة للتفاصيل.",
     "p1": "الأساسية",
     "p1sub": "إزالة الغبار وانتعاش يومي.",
     "p1items": [
-      "شفط الأوساخ والغبار غير الملتصق",
-      "تنظيف الأسطح التي يمكن الوصول إليها",
-      "تنظيف الزجاج من الداخل",
-      "تنظيف فرش الأرضية تنظيفًا جافًا"
+      "شفط الكراسي والأرضية والدعاسات",
+      "تنظيف التابلوه والأبواب من جوّا وأماكن التخزين والأسطح اللي منقدر نوصلها",
+      "تنظيف البلّور الأمامي والجانبي من جوّا",
+      "تنظيف زجاج المرايا اللي منقدر نوصلها بأمان"
     ],
     "p2": "المكثّفة",
     "p2sub": "تنظيف أعمق حتى الفواصل.",
     "p2items": [
       "كل خدمات الباقة الأساسية",
-      "تنظيف أعمق للفواصل وأماكن التخزين",
-      "العناية بأسطح اللمس بما يناسب خامتها",
-      "تنظيف أشمل لمنطقة القدمين"
-    ],
-    "p3": "الأقمشة بلس",
-    "p3sub": "مع غسيل المقاعد والأقمشة.",
-    "p3items": [
-      "كل خدمات الباقة المكثّفة",
-      "غسيل المقاعد المناسبة للتنظيف الرطب",
-      "تنظيف الأرضيات النسيجية المناسبة",
-      "اختبار الخامة والاتفاق على وقت التجفيف"
+      "تنظيف أدق للفواصل والحواف والزوايا الصعبة",
+      "تنظيف مفصّل لأماكن التخزين وجيوب الأبواب والأسطح اللي بتلمسها كتير",
+      "شفط أدق لخياطة الكراسي والأرضية والدعاسات"
     ],
     "perCab": "السعر المخطّط لكل كابينة",
     "choose": "اختر الباقة",
@@ -767,8 +732,8 @@ const translations = {
         "موقف مناسب ومسموح بالعمل فيه، وإمكانية الوصول إلى الكابينة، وكهرباء وماء عند الحاجة. ويجب الاتفاق مسبقًا على جمع مياه التنظيف والتخلص منها بالطريقة الصحيحة. حدّد في نموذج الطلب إن كان يتوفر مقبس كهرباء أو تحتاج منا إحضار مصدر كهرباء. نتفق على إمكانية توفيره مسبقًا."
       ],
       [
-        "هل أستطيع القيادة مباشرة بعد غسيل الأقمشة؟",
-        "تحتاج الأقمشة إلى وقت كافٍ للجفاف بحسب الخامة والرطوبة والتهوية. نتفق في الموقع على الوقت المناسب لاستخدام الكابينة مجددًا."
+        "شو الفرق بين الأساسية والمكثّفة؟",
+        "الأساسية للتنظيف الداخلي الدوري. المكثّفة بتشمل كل شي فيها وبتزيد تنظيف أدق للفواصل والزوايا وأماكن التخزين وخياطة الكراسي."
       ],
       [
         "هل تشمل الأسعار الكبائن شديدة الاتساخ؟",
@@ -805,17 +770,17 @@ const translations = {
     "dashLabel": "لوحة القيادة",
     "floorLabel": "الأرضية",
     "seatTitle": "مكانك. وراحتك.",
-    "seatText": "شفط الأوساخ من المقاعد، أو غسيل الأقمشة المناسبة. غسيل الأقمشة مخطط ضمن باقة الأقمشة بلس.",
+    "seatText": "منشفط الكراسي. بالمكثّفة مناخد وقت زيادة على الخياطة والفواصل.",
     "dashTitle": "رؤية أوضح. وتفاصيل أنظف.",
     "dashText": "تنظيف الأسطح المتاحة والزجاج من الداخل. الباقة المكثفة تشمل عناية إضافية بالفواصل وأماكن التخزين.",
     "floorTitle": "النظافة من الأساس.",
-    "floorText": "شفط منطقة القدمين وتنظيف الدعاسات جافًا. تنظيف الأرضيات القماشية المناسبة ضمن باقة الأقمشة بلس.",
+    "floorText": "منشفط الأرضية والدعاسات. بالمكثّفة مننظّف الزوايا والحواف بشكل أدق.",
     "windowsLabel": "الزجاج",
     "windowsTitle": "رؤية أوضح من جوّا.",
     "windowsText": "مننظّف الزجاج الأمامي والشبابيك الجانبية من جوّا.",
     "mirrorsLabel": "المرايا",
     "mirrorsTitle": "مرايا نظيفة.",
-    "mirrorsText": "مننظّف زجاج المرايا اللي فينا نوصلها بأمان، حسب الاتفاق.",
+    "mirrorsText": "تنظيف زجاج المرايا اللي منقدر نوصلها بأمان مشمول بالباقتين.",
     "tapHint": "اضغط على الجزء لتعرف طريقة العناية",
     "discover": "اكتشف الكابينة",
     "ribbon1": "تنظيف داخلي متنقل",
@@ -838,9 +803,8 @@ const translations = {
     "buildingNumberPlaceholder": "مثلًا 12a",
     "addressHint": "أدخل عنوان المكان الذي تريد تنظيف الشاحنة فيه.",
     "serviceAreaLabel": "منطقة خدمتنا",
-    "p1difference": "للغبار والأسطح والزجاج الداخلي.",
-    "p2difference": "الأساسية + عناية أعمق بالفواصل وأماكن التخزين.",
-    "p3difference": "المكثّفة + غسيل المقاعد والأرضيات القماشية المناسبة.",
+    "p1difference": "تنظيف داخلي كامل للعناية الدورية.",
+    "p2difference": "كل شي بالأساسية، مع تنظيف أدق بالفواصل والحواف والزوايا.",
     "bookingProgress": "خطوات تجهيز الطلب",
     "bookingStep1": "التنظيف",
     "bookingStep2": "الموقع",

@@ -1,8 +1,8 @@
 'use strict';
 const brand='KABIVO';
 const phone='4915153520733';
-const prices={'Basis':99,'Intensiv':149,'Textil Plus':229};
-const packageKeys={'Basis':'p1','Intensiv':'p2','Textil Plus':'p3'};
+const prices={'Basis':99,'Intensiv':149};
+const packageKeys={'Basis':'p1','Intensiv':'p2'};
 const locales={de:'de-DE',en:'en-IE',tr:'tr-TR',ar:'ar-EG'};
 const $=id=>document.getElementById(id);
 const form=$('planner'),quantity=$('quantity'),city=$('city'),street=$('street'),postalCode=$('postal-code'),buildingNumber=$('building-number'),date=$('date'),notes=$('notes');

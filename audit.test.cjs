@@ -57,7 +57,7 @@ test('defence in depth: restrictive CSP, no inline execution, no-JS form inert, 
   for(const file of ['app.js','motion.js','navigation.js'])assert.doesNotMatch(source(file),/\b(?:eval|fetch)\s*\(|innerHTML\s*=|document\.write\s*\(|localStorage|sessionStorage|sendBeacon/);
  }finally{dom.window.close();}
 });
-const prices={Basis:99,Intensiv:149,'Textil Plus':229};
+const prices={Basis:99,Intensiv:149};
 for(const lang of ['de','en','tr','ar'])for(const pkg of Object.keys(prices))for(const power of ['available','needed','unsure'])for(const count of [1,2,20]){
  test(`${lang} / ${pkg} / ${power} / ${count}: review, total and safely encoded WhatsApp draft agree`,()=>{
   const a=setup(lang);try{
@@ -99,9 +99,9 @@ test('edit/back/language switching preserves entries and refreshes draft; reset 
  const a=setup();try{
   assert.ok(!a.$('planner').hasAttribute('inert'));
   a.submit();a.address();a.submit();a.d.querySelector('[data-edit-step="0"]').click();
-  a.d.querySelector('#package-3').click();a.input('quantity','3');assert.ok(!a.$('whatsapp-ready').hasAttribute('href'));
-  a.submit();a.submit();assert.equal(a.$('total').textContent,'€687.00');assert.ok(a.$('review-address').textContent.includes('Teststraße'));
-  a.$('language').value='tr';a.$('language').dispatchEvent(new a.w.Event('change'));assert.equal(a.$('review-package').textContent,a.run("t('p3')"));assert.equal(new URL(a.$('whatsapp-ready').href).searchParams.get('text'),a.$('result').textContent);
+  a.d.querySelector('#package-2').click();a.input('quantity','3');assert.ok(!a.$('whatsapp-ready').hasAttribute('href'));
+  a.submit();a.submit();assert.equal(a.$('total').textContent,'€447.00');assert.ok(a.$('review-address').textContent.includes('Teststraße'));
+  a.$('language').value='tr';a.$('language').dispatchEvent(new a.w.Event('change'));assert.equal(a.$('review-package').textContent,a.run("t('p2')"));assert.equal(new URL(a.$('whatsapp-ready').href).searchParams.get('text'),a.$('result').textContent);
   a.$('planner').reset();await new Promise(resolve=>a.w.setTimeout(resolve,5));
   assert.equal(a.$('booking-step-0').hidden,false);assert.equal(a.$('city').value,'');assert.equal(a.$('quantity').value,'1');assert.equal(a.$('draft-panel').hidden,true);assert.equal(a.$('whatsapp-ready').hidden,true);assert.equal(a.d.querySelector('[data-go-step="2"]').disabled,true);assert.equal(a.$('errors').textContent,'');
  }finally{a.close();}
@@ -191,6 +191,18 @@ test('windows and mirrors work from their numbered markers and text buttons in a
     tab.click();
     assert.equal(marker.getAttribute('aria-pressed'),'true');
    }
+  }finally{a.close();}
+ }
+});
+
+test('only Basis and Intensiv are shown and selectable at the approved plan prices',()=>{
+ for(const lang of ['de','en','tr','ar']){
+  const a=setup(lang);
+  try{
+   assert.deepEqual([...a.d.querySelectorAll('[data-card]')].map(e=>e.dataset.card),['Basis','Intensiv']);
+   assert.deepEqual([...a.d.querySelectorAll('#planner [name=package]')].map(e=>e.value),['Basis','Intensiv']);
+   assert.equal(a.run("t('p1items').length"),4);
+   assert.equal(a.run("t('p2items').length"),4);
   }finally{a.close();}
  }
 });
