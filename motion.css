@@ -175,3 +175,11 @@ main{overflow-x:clip}
 
 
 .cabin-visual{position:relative}.cabin-visual img{display:block}.hotspot{translate:-50% -50%}
+
+/* The main booking action and service area follow the cabin image. */
+.hero-media{position:relative;min-inline-size:0;align-self:center;inline-size:100%}
+.hero-media .hero-image{display:block}
+.hero-under-image{position:relative;z-index:2;display:grid;justify-items:center;gap:10px;text-align:center;padding-inline:8px}
+.hero-under-image .hero-actions{justify-content:center;margin:0}
+.hero-city-line{margin:0;color:#aebebb;font-size:.81rem;line-height:1.55;max-inline-size:100%;overflow-wrap:break-word}
+@media(max-width:650px){.hero-media .hero-image{margin-block:12px 5px}.hero-under-image{gap:9px}.hero-city-line{font-size:.75rem}}
