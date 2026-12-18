@@ -172,3 +172,25 @@ test('KABIVO is the title, legal display name and WhatsApp enquiry brand in ever
   }finally{a.close();}
  }
 });
+
+test('windows and mirrors work from their numbered markers and text buttons in all languages',()=>{
+ for(const lang of ['de','en','tr','ar']){
+  const a=setup(lang,{motion:true,reducedMotion:true});
+  try{
+   for(const [zone,n] of [['windows','04'],['mirrors','05']]){
+    const marker=a.d.querySelector('.hotspot-map button[data-zone="'+zone+'"]');
+    const tab=a.d.querySelector('.zone-selector button[data-zone="'+zone+'"]');
+    assert.equal(marker.querySelector('[aria-hidden=true]').textContent,n);
+    assert.equal(marker.querySelector('.sr-only').textContent,a.run("t('"+zone+"Label')"));
+    marker.click();
+    assert.equal(a.d.querySelector('.zone-number').textContent,n);
+    assert.equal(a.$('zone-title').textContent,a.run("t('"+zone+"Title')"));
+    assert.equal(a.$('zone-text').textContent,a.run("t('"+zone+"Text')"));
+    assert.equal(tab.getAttribute('aria-pressed'),'true');
+    a.d.querySelector('.zone-selector [data-zone=seat]').click();
+    tab.click();
+    assert.equal(marker.getAttribute('aria-pressed'),'true');
+   }
+  }finally{a.close();}
+ }
+});

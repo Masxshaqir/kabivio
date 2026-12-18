@@ -16,7 +16,7 @@
   const title=document.getElementById('zone-title'),description=document.getElementById('zone-text');
   title.dataset.i18n=zone+'Title';description.dataset.i18n=zone+'Text';
   title.textContent=localText(zone+'Title');description.textContent=localText(zone+'Text');
-  zoneInfo.querySelector('.zone-number').textContent={seat:'01',dash:'02',floor:'03'}[zone];
+  zoneInfo.querySelector('.zone-number').textContent={seat:'01',dash:'02',floor:'03',windows:'04',mirrors:'05'}[zone];
  };
  document.querySelectorAll('[data-zone]').forEach(button=>button.addEventListener('click',()=>{
   if(zone===button.dataset.zone)return;
