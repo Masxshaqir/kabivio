@@ -10,7 +10,7 @@ Please review mobile usability, text clarity, package selection, animations and 
 
 The form requires the cleaning location’s city, street, five-digit German postal code, and house or company building number. These fields are included in the WhatsApp draft. It also asks whether a power socket is available, a power supply is needed, or the customer is unsure. This answer is required and included in the WhatsApp message addressed to the business contact. Power arrangements are confirmed before the appointment. The visitor chooses whether to send it. No message, booking or payment is created automatically. Prices are provisional planning prices.
 
-This is a pre-launch review version. It does not establish that business registration, insurance, final legal disclosures or appointment availability have been completed. The cabin artwork is an AI-generated illustration, not a customer vehicle.
+This is a pre-launch review version. It does not establish that business registration, insurance, final legal disclosures or appointment availability have been completed. The cabin photograph shows a real Scania S730, not a customer vehicle.
 
 ## Files and hosting
 
@@ -22,7 +22,7 @@ The website is plain HTML, CSS and JavaScript. No build step or API key is requi
 - `motion.js`: interactive cabin areas and motion controls
 - `style.css` and `motion.css`: layout, responsive styling and animation
 - `fonts.css` and `.woff2` files: self-hosted Manrope and Noto Sans Arabic fonts
-- `cabin-motion.jpg`: illustrative cabin artwork
+- `scania-s730-cab.webp`: [Scania S730 dash](https://commons.wikimedia.org/wiki/File:Scania_S730_dash.jpg) by Herranderssvensson, cropped, resized and optimized under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The license applies to the photo.
 
 Font licenses are included in `manrope-OFL.txt` and `notosansarabic-OFL.txt`. The website respects the device’s reduced-motion preference with animations running automatically otherwise.
 

@@ -18,8 +18,8 @@ const translations = {
     "cta": "Reinigung auswählen",
     "secondary": "Fragen? WhatsApp",
     "heroNote": "Persönlich mit Marcus · Für Fahrer & kleine Flotten",
-    "imageAlt": "3D-Illustration einer offenen LKW-Kabine mit Sitz, Cockpit und Fußraum",
-    "imageCaption": "KI-Illustration · kein Kundenfahrzeug",
+    "imageAlt": "Fahrerhaus eines Scania S730 mit Fahrersitz, Cockpit und Fußraum",
+    "imageCaption": "Scania S730 · Beispielfoto, kein Kundenfahrzeug",
     "imageTag": "Ein frisches Gefühl für unterwegs.",
     "strip1": "Bei dir vor Ort",
     "strip1b": "Standort nach Absprache",
@@ -213,7 +213,8 @@ const translations = {
     "reviewDisclaimer": "Unverbindliche Anfrage. Preis und Termin werden erst nach unserer Rückmeldung bestätigt.",
     "stepLocalNote": "Deine Angaben bleiben beim Zurückgehen erhalten. Gesendet wird erst über WhatsApp.",
     "costEquation": "{count} × {unit} pro Kabine",
-    "packageRequired": "Bitte wähle ein Reinigungspaket."
+    "packageRequired": "Bitte wähle ein Reinigungspaket.",
+    "imageCredit": "Foto (zugeschnitten)"
   },
   "en": {
     "title": "Kabivio · Mobile truck cabin cleaning in Frankfurt am Main, Offenbach and Hanau",
@@ -234,8 +235,8 @@ const translations = {
     "cta": "Choose your clean",
     "secondary": "Questions? WhatsApp",
     "heroNote": "Personally with Marcus · For drivers & small fleets",
-    "imageAlt": "3D illustration of an open truck cabin with a seat, cockpit and footwell",
-    "imageCaption": "AI illustration · not a customer vehicle",
+    "imageAlt": "Scania S730 cab with driver’s seat, dashboard and footwell",
+    "imageCaption": "Scania S730 · Reference photo, not a customer vehicle",
     "imageTag": "A fresh feeling for the road.",
     "strip1": "At your location",
     "strip1b": "By prior arrangement",
@@ -429,7 +430,8 @@ const translations = {
     "reviewDisclaimer": "This is a non-binding enquiry. We confirm the final price and appointment after reviewing your request.",
     "stepLocalNote": "Your details stay filled in when you go back. Sending happens through WhatsApp.",
     "costEquation": "{count} × {unit} per cabin",
-    "packageRequired": "Please choose a cleaning package."
+    "packageRequired": "Please choose a cleaning package.",
+    "imageCredit": "Photo (cropped)"
   },
   "tr": {
     "title": "Kabivio · Frankfurt am Main, Offenbach ve Hanau’da mobil tır kabini temizliği",
@@ -450,8 +452,8 @@ const translations = {
     "cta": "Temizliğini seç",
     "secondary": "Sorunuz mu var? WhatsApp",
     "heroNote": "Doğrudan Marcus ile · Sürücüler ve küçük filolar için",
-    "imageAlt": "Koltuk, kokpit ve ayak bölümünü gösteren açık kamyon kabininin 3B görseli",
-    "imageCaption": "Yapay zekâ görseli · müşteri aracı değildir",
+    "imageAlt": "Scania S730 kabininde sürücü koltuğu, gösterge paneli ve ayak bölümü",
+    "imageCaption": "Scania S730 · Örnek fotoğraf, müşteri aracı değil",
     "imageTag": "Yol için yepyeni bir his.",
     "strip1": "Bulunduğunuz yerde",
     "strip1b": "Önceden kararlaştırılan konumda",
@@ -645,7 +647,8 @@ const translations = {
     "reviewDisclaimer": "Bu bağlayıcı olmayan bir taleptir. Kesin fiyatı ve randevuyu talebinizi değerlendirdikten sonra onaylarız.",
     "stepLocalNote": "Geri döndüğünüzde bilgileriniz korunur. Gönderim WhatsApp üzerinden yapılır.",
     "costEquation": "{count} × kabin başına {unit}",
-    "packageRequired": "Lütfen bir temizlik paketi seçin."
+    "packageRequired": "Lütfen bir temizlik paketi seçin.",
+    "imageCredit": "Fotoğraf (kırpılmış)"
   },
   "ar": {
     "title": "كابيفيو Kabivio · تنظيف كبائن الشاحنات في فرانكفورت وأوفنباخ وهاناو",
@@ -666,8 +669,8 @@ const translations = {
     "cta": "اختر خدمة التنظيف",
     "secondary": "عندك سؤال؟ واتساب",
     "heroNote": "مع ماركوس مباشرة · للسائقين والأساطيل الصغيرة",
-    "imageAlt": "رسم ثلاثي الأبعاد لكابينة شاحنة مفتوحة يظهر المقعد ولوحة القيادة والأرضية",
-    "imageCaption": "صورة مولّدة بالذكاء الاصطناعي · ليست شاحنة عميل",
+    "imageAlt": "كبينة سكانيا S730 من الداخل، مع كرسي السائق والتابلوه وأرضية الكبينة",
+    "imageCaption": "سكانيا S730 · صورة توضيحية، مو شاحنة زبون",
     "imageTag": "إحساس جديد على الطريق.",
     "strip1": "نصل إلى موقعك",
     "strip1b": "في مكان يُحدَّد مسبقًا",
@@ -861,6 +864,7 @@ const translations = {
     "reviewDisclaimer": "هذا استفسار غير ملزم. نؤكد السعر النهائي والموعد بعد مراجعة طلبك.",
     "stepLocalNote": "بياناتك بتبقى محفوظة أثناء الرجوع بين الخطوات. الإرسال بيكون عبر واتساب.",
     "costEquation": "{count} × {unit} لكل كابينة",
-    "packageRequired": "يرجى اختيار باقة التنظيف."
+    "packageRequired": "يرجى اختيار باقة التنظيف.",
+    "imageCredit": "الصورة (مقصوصة)"
   }
 };
